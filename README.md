@@ -12,5 +12,5 @@ Using the dataset about crime, the number of trees, the amount of condemned hous
 ## Datasets used:
 -CRIME:[https://data.wprdc.org/dataset/monthly-criminal-activity-dashboard]
 -MUNICIPAL PARKS:[https://data.wprdc.org/dataset/allegheny-county-municipal-parks]
--NUMBER OF TREES:[]
--CONDEMNED HOUSING:[]
+-NUMBER OF TREES:[https://data.wprdc.org/datastore/dump/1515a93c-73e3-4425-9b35-1cd11b2196da]
+-CONDEMNED HOUSING:[https://data.wprdc.org/datastore/dump/0a963f26-eb4b-4325-bbbc-3ddf6a871410]
